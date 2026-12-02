@@ -21,7 +21,9 @@ Use this after you build a signed **Android App Bundle (`.aab`)** from this repo
 
 ## 3. Store listing
 
-Copy from [store-listing-en-US.md](./store-listing-en-US.md). You still need:
+Copy from [store-listing-en-US.md](./store-listing-en-US.md). **Do not** paste AI marketing copy or “earn money” hype into the description—Google rejects unverifiable claims (“millions of players,” “#1,” “it works!!!”). If you get a **Metadata policy** rejection, use [METADATA_POLICY_FIX.md](./METADATA_POLICY_FIX.md).
+
+You still need:
 
 - **App icon:** 512×512 PNG — `play-store/icon-512.png`
 - **Feature graphic:** 1024×500 PNG — `play-store/feature-graphic.png`

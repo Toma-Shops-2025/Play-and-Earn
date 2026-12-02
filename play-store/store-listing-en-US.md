@@ -1,5 +1,7 @@
 # Store listing (en-US)
 
+Paste these strings into Play Console → **Main store listing**. Avoid rankings, “millions of users,” guaranteed payouts, or hype (“best,” “#1,” “it works!!!”). See [METADATA_POLICY_FIX.md](./METADATA_POLICY_FIX.md) if Google rejects metadata.
+
 ## Short description (max 80 characters)
 
 Virtual coin arcade: spin, slots, scratch cards, and daily rewards.

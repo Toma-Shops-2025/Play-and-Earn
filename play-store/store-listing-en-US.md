@@ -2,6 +2,12 @@
 
 Paste these strings into Play Console → **Main store listing**. Avoid rankings, “millions of users,” guaranteed payouts, or hype (“best,” “#1,” “it works!!!”). See [METADATA_POLICY_FIX.md](./METADATA_POLICY_FIX.md) if Google rejects metadata.
 
+## App name (max 30 characters)
+
+Play N' Earn
+
+Do **not** use taglines in the title (e.g. `PlayNEarn - CashOut Every 3Hrs`)—Google treats payout timing and “cash out” promises as promotional metadata.
+
 ## Short description (max 80 characters)
 
 Virtual coin arcade: spin, slots, scratch cards, and daily rewards.

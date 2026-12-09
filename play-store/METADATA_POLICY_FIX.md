@@ -1,6 +1,21 @@
 # Fix Google Play metadata policy rejection
 
-Google flagged **Full description (en-US)** for misleading or noncompliant listing text (for example: “Join millions of players…”, hype about wallets, or multiple exclamation marks). That copy is **not** in this repo—the compliant version lives in [store-listing-en-US.md](./store-listing-en-US.md).
+## Common rejection: promotional text in the **app name**
+
+If Policy status shows **Metadata policy** and **Where this issue was found → App name (en-US)** with evidence like `CashOut Every 3Hrs` or `PlayNEarn - CashOut Every 3Hrs`:
+
+- **Why:** Google does not allow **price or promotional details** in the title (payout frequency, “free money,” “cash out now,” discounts, etc.). A subtitle after a dash counts as part of the app name.
+- **Fix:** Set **App name** to exactly the brand name—no tagline:
+
+  `Play N' Earn`
+
+  Remove anything after a hyphen, pipe, or colon (`- CashOut Every 3Hrs`, `- Earn Real Money`, etc.). Keep “every 3 hours” and cashout rules in the **full description** or **in-app FAQ**, not the title or short description.
+
+Then **Save** the main store listing and **resubmit** the rejected release (or submit a new release if Console requires it). You usually do **not** need a new APK for a title-only fix.
+
+---
+
+Google may also flag **Full description (en-US)** for misleading or noncompliant listing text (for example: “Join millions of players…”, hype about wallets, or multiple exclamation marks). That copy is **not** in this repo—the compliant version lives in [store-listing-en-US.md](./store-listing-en-US.md).
 
 ## What to change in Play Console
 
